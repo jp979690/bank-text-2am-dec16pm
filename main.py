@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Writes the entry line to /output/entry.txt."""
+import os
+
+LINE = "It's me, your balance: that 2 A.M. air fryer has a name now, and apparently so does the overdraft."
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE + "\n")
+
+if __name__ == "__main__":
+    main()
