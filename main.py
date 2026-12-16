@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Writes the entry line to /output/entry.txt."""
+"""
+Revision: README badges and bounty link added.
+Writes the entry line to /output/entry.txt."""
 import os
 
 LINE = "It's me, your balance: that 2 A.M. air fryer has a name now, and apparently so does the overdraft."
